@@ -289,6 +289,32 @@ BBOX,Sep 2025,Net Profit,56
 BBOX,Dec 2025,Net Profit,50
 BBOX,Mar 2026,Net Profit,65
 BBOX,Jun 2026,Net Profit,56
+BIKAJI,Jun 2023,Sales,482
+BIKAJI,Sep 2023,Sales,609
+BIKAJI,Dec 2023,Sales,624
+BIKAJI,Mar 2024,Sales,614
+BIKAJI,Jun 2024,Sales,572
+BIKAJI,Sep 2024,Sales,721
+BIKAJI,Dec 2024,Sales,715
+BIKAJI,Mar 2025,Sales,611
+BIKAJI,Jun 2025,Sales,653
+BIKAJI,Sep 2025,Sales,830
+BIKAJI,Dec 2025,Sales,790
+BIKAJI,Mar 2026,Sales,721
+BIKAJI,Jun 2026,Sales,734
+BIKAJI,Jun 2023,Net Profit,41
+BIKAJI,Sep 2023,Net Profit,60
+BIKAJI,Dec 2023,Net Profit,46
+BIKAJI,Mar 2024,Net Profit,116
+BIKAJI,Jun 2024,Net Profit,58
+BIKAJI,Sep 2024,Net Profit,69
+BIKAJI,Dec 2024,Net Profit,28
+BIKAJI,Mar 2025,Net Profit,40
+BIKAJI,Jun 2025,Net Profit,59
+BIKAJI,Sep 2025,Net Profit,78
+BIKAJI,Dec 2025,Net Profit,62
+BIKAJI,Mar 2026,Net Profit,56
+BIKAJI,Jun 2026,Net Profit,59
 BIRLACORPN,Jun 2023,Sales,2407
 BIRLACORPN,Sep 2023,Sales,2286
 BIRLACORPN,Dec 2023,Sales,2310
@@ -471,32 +497,6 @@ CYIENT,Sep 2025,Net Profit,143
 CYIENT,Dec 2025,Net Profit,97
 CYIENT,Mar 2026,Net Profit,66
 CYIENT,Jun 2026,Net Profit,109
-DBL,Jun 2023,Sales,2921
-DBL,Sep 2023,Sales,2849
-DBL,Dec 2023,Sales,2877
-DBL,Mar 2024,Sales,3366
-DBL,Jun 2024,Sales,3134
-DBL,Sep 2024,Sales,2497
-DBL,Dec 2024,Sales,2590
-DBL,Mar 2025,Sales,3096
-DBL,Jun 2025,Sales,2620
-DBL,Sep 2025,Sales,1926
-DBL,Dec 2025,Sales,2138
-DBL,Mar 2026,Sales,2300
-DBL,Jun 2026,Sales,2378
-DBL,Jun 2023,Net Profit,12
-DBL,Sep 2023,Net Profit,73
-DBL,Dec 2023,Net Profit,113
-DBL,Mar 2024,Net Profit,3
-DBL,Jun 2024,Net Profit,140
-DBL,Sep 2024,Net Profit,266
-DBL,Dec 2024,Net Profit,158
-DBL,Mar 2025,Net Profit,277
-DBL,Jun 2025,Net Profit,271
-DBL,Sep 2025,Net Profit,214
-DBL,Dec 2025,Net Profit,789
-DBL,Mar 2026,Net Profit,124
-DBL,Jun 2026,Net Profit,128
 DEEPINDS,Jun 2023,Sales,101
 DEEPINDS,Sep 2023,Sales,101
 DEEPINDS,Dec 2023,Sales,105
@@ -1695,6 +1695,32 @@ MOL,Sep 2025,Net Profit,12
 MOL,Dec 2025,Net Profit,-4
 MOL,Mar 2026,Net Profit,8
 MOL,Jun 2026,Net Profit,48
+MWL,Jun 2023,Sales,201
+MWL,Sep 2023,Sales,199
+MWL,Dec 2023,Sales,181
+MWL,Mar 2024,Sales,237
+MWL,Jun 2024,Sales,229
+MWL,Sep 2024,Sales,238
+MWL,Dec 2024,Sales,270
+MWL,Mar 2025,Sales,324
+MWL,Jun 2025,Sales,276
+MWL,Sep 2025,Sales,317
+MWL,Dec 2025,Sales,350
+MWL,Mar 2026,Sales,265
+MWL,Jun 2026,Sales,316
+MWL,Jun 2023,Net Profit,2
+MWL,Sep 2023,Net Profit,2
+MWL,Dec 2023,Net Profit,6
+MWL,Mar 2024,Net Profit,12
+MWL,Jun 2024,Net Profit,6
+MWL,Sep 2024,Net Profit,7
+MWL,Dec 2024,Net Profit,8
+MWL,Mar 2025,Net Profit,8
+MWL,Jun 2025,Net Profit,10
+MWL,Sep 2025,Net Profit,11
+MWL,Dec 2025,Net Profit,14
+MWL,Mar 2026,Net Profit,15
+MWL,Jun 2026,Net Profit,12
 NAVKARCORP,Dec 2014,Sales,84
 NAVKARCORP,Mar 2015,Sales,84
 NAVKARCORP,Jun 2015,Sales,82
